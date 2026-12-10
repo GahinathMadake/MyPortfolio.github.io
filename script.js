@@ -131,12 +131,12 @@ const projects = [
     id: 6,
     title: "ShadCN UI Practice",
     description: "Built a frontend-only project using Shadcn to explore and master its components. Focused on designing clean, responsive UI by effectively using Shadcn assets. This project helped strengthen my understanding of modern UI practices and efficient component-based design.",
-    image: "./assets/Projects/shadCNUI.png",
+    image: "./assets/Projects/ShadCNUI.png",
     link: "https://shadcn-ui-assignment.netlify.app/",
   },
 
    // -------  Digital Portfolio  -------
-   {
+  {
     id: 5,
     title: "Digital Portfolio",
     description: "My professional portfolio is designed to showcase my skills, experience, and projects in a simple and organized way. It highlights my work in web development and problem-solving, helping others understand my expertise. It also makes it easy for professionals to connect with me for collaborations and new opportunities.",
